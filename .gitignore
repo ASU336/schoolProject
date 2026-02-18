@@ -1,0 +1,18 @@
+# 后端（Java）
+backend/jdk21.tar.gz
+backend/logs/
+backend/tmp/
+
+# 数据库（MySQL）
+mysql/data/
+mysql/logs/
+
+# 前端/代理（Nginx）
+nginx/logs/
+nginx/temp/
+
+# 通用忽略项
+*.log
+*.tmp
+.env
+.DS_Store
